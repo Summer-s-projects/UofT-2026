@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "h2s-imucj-backend-benchmark"
+version = "0.1.0"
+description = "Local Fake FEZ and Fake Nighthawk SQD benchmark for selected molecules"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<2",
+  "scipy>=1.13,<1.14",
+  "pyscf>=2.14,<2.15",
+  "ffsim>=0.0.80,<0.0.81",
+  "jax>=0.4.30,<0.5",
+  "qiskit>=2.2,<3",
+  "qiskit-aer>=0.17,<0.18",
+  "qiskit-ibm-runtime>=0.45,<0.46",
+  "qiskit-addon-sqd>=0.12,<0.13",
+  "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+notebook = [
+  "jupyter>=1.1",
+  "ipykernel>=6.29",
+  "ipywidgets>=8.1",
+  "pylatexenc>=2.10",
+]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

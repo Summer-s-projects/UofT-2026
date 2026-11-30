@@ -1,0 +1,55 @@
+{
+  "ansatz": "Im-uCJ",
+  "backends": [
+    {
+      "connectivity": "heavy-hex",
+      "display_name": "Fake FEZ",
+      "key": "fake_fez"
+    },
+    {
+      "connectivity": "square",
+      "display_name": "Fake Nighthawk",
+      "key": "fake_nighthawk"
+    }
+  ],
+  "circuit_views": {
+    "decomposed_one_level": "circuits/h2s_decomposed_one_level_before_transpilation.png",
+    "decomposed_two_levels": "circuits/h2s_decomposed_two_levels_before_transpilation.png",
+    "logical_full_blocks": "circuits/h2s_logical_full_blocks_before_transpilation.png"
+  },
+  "completed_at_utc": "2026-11-30T20:33:05.771386+00:00",
+  "configuration": {
+    "basis": "sto-3g",
+    "batches": 5,
+    "iterations": 5,
+    "molecule": "H2S",
+    "samples_per_batch": 100,
+    "shots": 1000,
+    "simulator_seed": 2026,
+    "sqd_seed": 24
+  },
+  "figures": [
+    "figures/h2s_sqd_energy_comparison_1000_shots.png",
+    "figures/h2s_sqd_error_comparison_1000_shots.png",
+    "figures/h2s_sqd_sample_quality_1000_shots.png"
+  ],
+  "qubit_layouts": [
+    "layouts/h2s_fake_fez.png",
+    "layouts/h2s_fake_nighthawk.png"
+  ],
+  "result_files": [
+    "results/fake_fez.json",
+    "results/fake_nighthawk.json"
+  ],
+  "run_id": "h2s-im-ucj-1000shots-20261130T172355.603700Z-0c0bebb4",
+  "sqd_reanalysis": {
+    "aer_sampling_performed": false,
+    "circuit_rebuilt": false,
+    "effective_samples_per_batch": 13,
+    "method": "mean of final-iteration batch energies",
+    "recomputed_at_utc": "2026-11-30T21:21:04.618522+00:00",
+    "source_counts_preserved": true
+  },
+  "started_at_utc": "2026-11-30T17:23:55.604135+00:00",
+  "status": "completed"
+}
