@@ -108,7 +108,7 @@ The logical Im-uCJ circuit uses one **shared local interaction-pair set** for bo
 flowchart TD
     NO["Full MP2 natural-orbital"] --> CCSD["CCSD amplitudes"]
     CCSD --> IM["ffsim for Im-uCJ"]
-    HF["Hartree-Fock occupation state"] --> CIRCUIT["Circuit and measu."]
+    HF["Hartree-Fock occupa.sta. "] --> CIRCUIT["Circuit and measu."]
     IM --> CIRCUIT
     NO --> INTEGRALS["NO one- and two-electron integrals"]
     INTEGRALS --> CASCI["Full-space CASCI reference energy"]
