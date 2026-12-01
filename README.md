@@ -10,14 +10,9 @@ The RHF-to-MP2 explanation below is a concise English summary of the relevant mo
 
 The selected XYZ geometry, charge, spin, and STO-3G basis define a finite-basis electronic-structure problem. With fixed nuclei (Born–Oppenheimer approximation), its electronic Hamiltonian in atomic units is
 
-$$
-\hat H_e =
--\frac{1}{2}\sum_i \nabla_i^2
--\sum_{iA}\frac{Z_A}{r_{iA}}
-+\sum_{i<j}\frac{1}{r_{ij}},
-\qquad
-\hat H_{\mathrm{total}} = \hat H_e + E_{\mathrm{NN}}
-$$
+```math
+\hat H_e = -\frac{1}{2}\sum_i \nabla_i^2 - \sum_{iA}\frac{Z_A}{r_{iA}} + \sum_{i \lt j}\frac{1}{r_{ij}}, \qquad \hat H_{\mathrm{total}} = \hat H_e + E_{\mathrm{NN}}
+```
 
 Here the terms represent electron kinetic energy, electron–nuclear attraction, electron–electron repulsion, and the constant nuclear-repulsion energy. The thesis provides the background for this preparation stage; the implementation is in [`chemistry.py`](src/h2s_imucj_benchmark/chemistry.py).
 
