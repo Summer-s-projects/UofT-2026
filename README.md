@@ -16,7 +16,7 @@ $$
 -\sum_{iA}\frac{Z_A}{r_{iA}}
 +\sum_{i<j}\frac{1}{r_{ij}},
 \qquad
-\hat H_{\mathrm{total}} = \hat H_e + E_{\mathrm{NN}}.
+\hat H_{\mathrm{total}} = \hat H_e + E_{\mathrm{NN}}
 $$
 
 Here the terms represent electron kinetic energy, electron–nuclear attraction, electron–electron repulsion, and the constant nuclear-repulsion energy. The thesis provides the background for this preparation stage; the implementation is in [`chemistry.py`](src/h2s_imucj_benchmark/chemistry.py).
