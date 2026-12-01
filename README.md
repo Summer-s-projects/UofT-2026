@@ -71,13 +71,9 @@ $$
 
 with the analogous four-index transformation for the electron-repulsion integrals. The resulting finite-basis electronic Hamiltonian can be written in second quantization as
 
-$$
-\hat H =
-E_{\mathrm{NN}}
-+ \sum_{pq,\sigma} h_{pq}\,a^\dagger_{p\sigma}a_{q\sigma}
-+ \frac{1}{2}\sum_{pqrs,\sigma\tau}(pq|rs)\,
-a^\dagger_{p\sigma}a^\dagger_{r\tau}a_{s\tau}a_{q\sigma}.
-$$
+```math
+\hat H = E_{\mathrm{NN}} + \sum_{pq,\sigma} h_{pq} a_{p\sigma}^{\dagger} a_{q\sigma} + \frac{1}{2}\sum_{pqrs,\sigma\tau}(pq \mid rs) a_{p\sigma}^{\dagger} a_{r\tau}^{\dagger} a_{s\tau} a_{q\sigma}.
+```
 
 The creation and annihilation operators act on spin-orbital occupations in Fock space. In code, the natural-orbital integrals are supplied to CASCI and to the SQD fermionic solver. CASCI provides the reference energy used to report the SQD error. The current CASCI call uses **all** spatial orbitals and **all** molecular electrons; it is full-space CASCI within the chosen basis, not an orbital-truncated active-space calculation [2, 3, 4].
 
