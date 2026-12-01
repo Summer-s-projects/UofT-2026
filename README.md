@@ -42,19 +42,20 @@ The columns of $C_{\mathrm{NO}}$ are natural-orbital coefficients; the eigenvalu
 The thesis discusses natural orbitals as a way to identify a compact active space. **This repository does not remove any orbitals:** it retains every spatial orbital in the selected STO-3G basis. Natural orbitals change the basis used for the subsequent calculations; here they do not reduce the qubit count.
 
 ```mermaid
+%%{init: {"themeVariables": {"fontSize": "13px"}, "flowchart": {"padding": 20, "nodeSpacing": 40, "rankSpacing": 45}}}%%
 flowchart TD
-    A["Selected XYZ geometry, charge, spin"] --> B["PySCF molecule and STO-3G AO basis"]
-    B --> C["AO overlap and electronic integrals"]
+    A["Selected XYZ geometry,<br/>charge, spin"] --> B["PySCF molecule and<br/>STO-3G AO basis"]
+    B --> C["AO overlap and<br/>electronic integrals"]
     C --> D["RHF: trial density"]
-    D --> E["Build Fock matrix and solve the generalized eigenproblem"]
-    E --> F["Occupy orbitals in pairs and update density"]
-    F --> G{"RHF SCF converged?"}
+    D --> E["Build Fock matrix and solve<br/>the generalized eigenproblem"]
+    E --> F["Occupy orbitals in pairs<br/>and update density"]
+    F --> G{"RHF SCF<br/>converged?"}
     G -->|"No: iterate"| E
-    G -->|"Yes"| H["Converged RHF orbitals and density"]
+    G -->|"Yes"| H["Converged RHF orbitals<br/>and density"]
     H --> I["MP2"]
-    I --> J["MP2 1-RDM in AO basis"]
-    J --> K["Generalized eigensolve with overlap S"]
-    K --> L["Natural orbitals and occupations"]
+    I --> J["MP2 1-RDM<br/>in AO basis"]
+    J --> K["Generalized eigensolve<br/>with overlap S"]
+    K --> L["Natural orbitals<br/>and occupations"]
     classDef rhfMp2 fill:#e8f5e9,stroke:#2e7d32,color:#1b5e20,stroke-width:2px
     class D,E,F,G,H,I,J,K,L rhfMp2
 ```
