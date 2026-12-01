@@ -42,7 +42,7 @@ The columns of $C_{\mathrm{NO}}$ are natural-orbital coefficients; the eigenvalu
 The thesis discusses natural orbitals as a way to identify a compact active space. **This repository does not remove any orbitals:** it retains every spatial orbital in the selected STO-3G basis. Natural orbitals change the basis used for the subsequent calculations; here they do not reduce the qubit count.
 
 ```mermaid
-%%{init: {"themeVariables": {"fontSize": "13px"}, "flowchart": {"padding": 20, "nodeSpacing": 40, "rankSpacing": 45}}}%%
+%%{init: {"themeVariables": {"fontSize": "10px"}, "flowchart": {"padding": 25, "nodeSpacing": 40, "rankSpacing": 45}}}%%
 flowchart TD
     A["Selected XYZ geometry,<br/>charge, spin"] --> B["PySCF molecule and<br/>STO-3G AO basis"]
     B --> C["AO overlap and<br/>electronic integrals"]
