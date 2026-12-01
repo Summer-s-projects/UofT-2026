@@ -104,6 +104,7 @@ After constructing the molecular problem, the code prepares a Hartree–Fock occ
 The logical Im-uCJ circuit uses one **shared local interaction-pair set** for both backends: nearest-neighbor same-spin pairs and heavy-hex-compatible opposite-spin diagonal pairs. This keeps the ansatz fixed while isolating the effect of backend connectivity and noise; the backend-specific transpiler then maps that same circuit to each device. The selected pairs are recorded in each result JSON.
 
 ```mermaid
+%%{init: {"themeVariables": {"fontSize": "10px"}, "flowchart": {"padding": 25, "nodeSpacing": 40, "rankSpacing": 45}}}%%
 flowchart TD
     NO["Full MP2 natural-orbital basis"] --> CCSD["CCSD amplitudes"]
     CCSD --> IM["ffsim constructs one-repetition Im-uCJ"]
