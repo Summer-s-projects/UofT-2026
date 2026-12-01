@@ -106,21 +106,21 @@ The logical Im-uCJ circuit uses one **shared local interaction-pair set** for bo
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "10px"}, "flowchart": {"padding":100, "nodeSpacing": 40, "rankSpacing": 45}}}%%
 flowchart TD
-    NO["Full MP2 natural-orbital basis"] --> CCSD["CCSD amplitudes"]
+    NO["Full MP2 natural-orbital"] --> CCSD["CCSD amplitudes"]
     CCSD --> IM["ffsim constructs one-repetition Im-uCJ"]
     HF["Hartree-Fock occupation state"] --> CIRCUIT["Logical circuit and measurement"]
     IM --> CIRCUIT
-    NO --> INTEGRALS["Natural-orbital one- and two-electron integrals"]
+    NO --> INTEGRALS["NO one- and two-electron integrals"]
     INTEGRALS --> CASCI["Full-space CASCI reference energy"]
-    CIRCUIT --> FEZTRANS["Transpile to Fake FEZ"]
-    CIRCUIT --> NIGHTTRANS["Transpile to Fake Nighthawk"]
-    FEZ["Fake FEZ: heavy-hex"] --> FEZTRANS
-    NIGHT["Fake Nighthawk: square"] --> NIGHTTRANS
+    CIRCUIT --> FEZTRANS["Trans. to Fake FEZ"]
+    CIRCUIT --> NIGHTTRANS["Trans. to Fake Nighthawk"]
+    FEZ["Fake FEZ:heavy-hex"] --> FEZTRANS
+    NIGHT["Fake Nighthawk:square"] --> NIGHTTRANS
     FEZTRANS --> FEZAER["Local Aer sampling"]
     NIGHTTRANS --> NIGHTAER["Local Aer sampling"]
     FEZAER --> FEZCOUNTS["Fake FEZ counts"]
     NIGHTAER --> NIGHTCOUNTS["Fake Nighthawk counts"]
-    FEZCOUNTS --> SQD["SQD configuration recovery and fermionic solves"]
+    FEZCOUNTS --> SQD["SQD"]
     NIGHTCOUNTS --> SQD
     INTEGRALS --> SQD
     SQD --> COMPARE["Compare SQD energies with CASCI"]
